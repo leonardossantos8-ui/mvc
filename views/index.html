@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensageiro Local</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Mensageiro Local</h1>
+      <p>Comunicação na rede local (Sprint 06 — MVC)</p>
+    </header>
+
+    <form id="form-mensagem">
+      <div class="campo">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" maxlength="40" required placeholder="Ex.: Aluno Teste" />
+      </div>
+      <div class="campo">
+        <label for="texto">Mensagem</label>
+        <textarea id="texto" rows="3" maxlength="500" required placeholder="Digite sua mensagem..."></textarea>
+      </div>
+      <button type="submit" id="btn-enviar">Enviar mensagem</button>
+      <p id="aviso" class="aviso" aria-live="polite"></p>
+    </form>
+
+    <section class="mural">
+      <h2>Mensagens recentes</h2>
+      <ul id="lista-mensagens"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
